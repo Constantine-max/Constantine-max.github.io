@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostiantyn Yeremieiev | Junior Software Developer</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edf1f4;color:#344457;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main{width:min(960px,100%);margin:4vw auto;background:white;box-shadow:0 10px 40px #17304413;border-top:5px solid #176a70;padding:6%}
+@media(min-width:960px){main{padding:52px 60px}}
+header,section,article>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+header{align-items:center;padding-bottom:32px;flex-wrap:wrap}
+.identity{display:flex;align-items:center;gap:20px}
+.portrait{flex:none;width:clamp(72px,10vw,104px);aspect-ratio:4/5;object-fit:cover;object-position:center 32%;border-radius:5px}
+@media(max-width:500px){.identity{gap:12px}.identity h1{font-size:clamp(20px,6vw,24px)}.identity p{font-size:16px}}
+h1,h2,h3,p{margin:0}
+h1,h3{color:#162e45;line-height:1.2}
+h1{font-size:clamp(29px,4vw,42px);letter-spacing:-.04em}
+header p{font-size:21px;margin-top:6px}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+a,button,h2,small{color:#106469}
+a,button{font:600 15px "Segoe UI",Arial,sans-serif;text-underline-offset:4px}
+button{border:0;background:none;padding:0;text-decoration:underline;cursor:pointer}
+a:hover,button:hover{color:#162e45}
+section{border-top:1px solid #ced8de;padding:26px 0}
+section:last-child{padding-bottom:0}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.13em;flex:0 0 23%}
+section>div{flex:1}
+article+article{margin-top:24px}
+article p{margin:6px 0}
+small{font-size:14px;font-weight:600}
+b{color:#162e45}
+section:last-child p+p{margin-top:6px}
+@media screen and (max-width:760px){main{margin:0;padding:30px 6%}header,section{display:block}nav{margin-top:18px}h2{margin-bottom:14px}article>div{flex-wrap:wrap;gap:4px}section{padding:20px 0}}
+@page{size:A4;margin:16mm}
+@media print{body{background:white;font-size:11.5pt}main{box-shadow:none;padding:24px 0;margin:0}.pdf{display:none}h1{font-size:25pt}section{padding:26px 0}article+article{margin-top:32px}h2{flex-basis:26%} .portrait{width:82px}article{break-inside:avoid}nav{gap:10px}}
+</style>
+<main>
+<header><div class="identity"><img class="portrait" src="portrait.png" alt="Kostiantyn Yeremieiev"><div><h1>Kostiantyn Yeremieiev</h1><p>Junior Software Developer</p></div></div>
+<nav><a href="https://github.com/Constantine-max">GitHub</a><a href="https://www.linkedin.com/in/костянтин-єремєєв-340a77274/">LinkedIn</a><a class="pdf" href="CV.pdf" download="Kostiantyn-Yeremieiev-CV.pdf">Download PDF</a></nav></header>
+<section><h2>Profile</h2><p>I build web applications and automation tools with TypeScript and Python. I use public APIs to explain Ethereum transactions and track market rankings. I also write command-line tools to check project submissions.</p></section>
+<section><h2>Selected projects</h2><div>
+<article><div><h3>Crypto Translator</h3></div>
+<p>Built a web app that explains Ethereum transactions from a transaction hash. It distinguishes ETH transfers, token transfers and spending approvals without asking users to connect a wallet.</p>
+<small>TypeScript · React · Ethereum JSON-RPC</small></article>
+<article><div><h3>InvestSignalBot</h3><a href="https://github.com/Constantine-max/InvestSignalBot" aria-label="InvestSignalBot source code">Source code</a></div>
+<p>Built a Telegram bot that ranks cryptocurrencies by market capitalization. Users can choose the top 10, 50 or 100 and see USD prices. The bot handles CoinGecko errors without stopping.</p>
+<small>Python · python-telegram-bot · CoinGecko API</small></article>
+<article><div><h3>Bounty Evidence CLI</h3><a href="https://github.com/Constantine-max/bounty-evidence-cli" aria-label="Bounty Evidence CLI source code">Source code</a></div>
+<p>Created a command-line tool that matches submission criteria to local test results. It generates a Markdown report and flags missing evidence so reviewers can spot incomplete submissions.</p>
+<small>JavaScript · Node.js · JSON · Markdown</small></article>
+</div></section>
+<section><h2>Technical skills</h2><div><p><b>Languages</b> &nbsp; TypeScript, JavaScript, Python</p><p><b>Development</b> &nbsp; React, Node.js, Git, automated testing</p><p><b>Integrations</b> &nbsp; REST APIs, JSON-RPC, Telegram Bot API</p></div></section>
+</main>
+</html>
+
+
